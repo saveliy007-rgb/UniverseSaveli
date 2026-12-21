@@ -1,2 +1,63 @@
-UniverseSaveli: The Plant Biological Defense "Hack" TechnologyProject Status: Open Source Patent for HumanityAuthor: Ded Saveli
-Date: May 3, 2026  1. Concept: The Mirror of NatureWe view human intelligence as the primary organ of digestion. Our technology is an intellectual mirror of natural defense mechanisms (similar to those of a "soy hamster"). We use our minds to "hack" the plant's protective locks before consumption, turning potential threats into clean, safe fuel.  2. Complete Technological CycleThis algorithm allows for high-quality protein production even in "home-made" conditions:  Decortication & Flotation: Complete removal of the hull and anti-nutrients by shedding the outer layer in water.  Alkaline Activation: Prolonged heating to 65°C in a mild alkaline solution (8 hours) to fully neutralize enzyme inhibitors.  Dispersion (Wet Grinding): Fine grinding of the activated core to maximize nutrient release.  Biological Fermentation: Further breakdown of the structure using bacteria (Kefir cultures or Kimchi bacteria). This makes the protein even easier to digest.  Targeted Coagulation: Precipitation of the protein matrix using temperature, acid, and gypsum (calcium sulfate).  3. Results95–98% Bioavailability: The protein is almost entirely absorbed by the body.  Absolute Purity: Full removal of the "agro-trace" (pesticides/fertilizers) and the plant's natural "chemical weapons".  
+\# Deep Processing of Plant Protein — working archive
+
+
+This repository contains early drafts, translations and working notes on the
+
+adaptation of nixtamalization principles to soy. Materials are kept as written
+
+for priority and reference. They are not a canonical version.
+
+
+\#\# Where to look
+
+
+- \`canonical/\` — versions with DOI, citation block and ORCID.
+
+- \`archive/raw-notes/\` — early drafts, kept unchanged.
+
+- \`archive/INCONSISTENCIES.md\` — known discrepancies between drafts.
+
+- \`archive/README-archive.md\` — note on the archive.
+
+
+\#\# Published record
+
+
+A separate published record exists for this methodology:
+
+
+- DOI (all versions): https://doi.org/10.5281/zenodo.25414338
+
+- ORCID: https://orcid.org/0009-0001-6409-8604
+
+
+\#\# Status and attribution
+
+
+Status: Open Source Patent for Public Use.
+
+Author: Grandfather Savely's Universe.
+
+License: Heritage of humanity. No corporation may monopolize this algorithm.
+
+Free use is encouraged with attribution to the methodology.
+
+
+\#\# Contact
+
+
+For questions, corrections or collaboration:
+
+- ORCID: 0009-0001-6409-8604
+
+- Email: saveliy007@gmail.com
+
+
+\#\# Note on drafts
+
+
+Files in \`archive/\` may contain inconsistencies (for example, 8 vs 12 hours for
+
+the alkaline stage, or different coagulant agents). They are preserved as
+
+written and are not edited. See \`archive/INCONSISTENCIES.md\` for the list.
